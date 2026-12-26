@@ -1,0 +1,29 @@
+{
+  "messages": {
+    "action.cancel": "Cancel",
+    "action.retry": "Try again",
+    "action.save": "Save",
+    "state.loading": "Loading…",
+    "state.saved": "Changes saved"
+  },
+  "errors": {
+    "error.not_found": {"status": 404, "text": "Object not found"},
+    "error.unauthorized": {"status": 401, "text": "Authentication required"},
+    "error.forbidden": {"status": 403, "text": "Insufficient permissions for this action"},
+    "error.rate_limited": {"status": 429, "text": "Execution limit exceeded"},
+    "error.upstream_rate_limited": {"status": 429, "text": "External service rate limited requests"},
+    "error.login_rate_limited": {"status": 429, "text": "Too many attempts. Try again later."},
+    "error.required_fields": {"status": 422, "text": "Required fields are missing"},
+    "error.internal": {"status": 500, "text": "Internal server error"},
+    "error.invalid_body": {"status": 400, "text": "Could not parse request body: check field names and types"},
+    "error.invalid_query": {"status": 400, "text": "Could not parse query parameters: check their names and values"},
+    "error.invalid_path": {"status": 400, "text": "Could not parse request address: check the identifier"},
+    "error.plugin_parameters": {"status": 400, "text": "Plugin rejected parameters", "scoped": true},
+    "error.plugin_conflict": {"status": 409, "text": "Integration data state conflict", "scoped": true},
+    "error.plugin_limit": {"status": 400, "text": "Message or operation limit exceeded", "scoped": true},
+    "error.plugin_unavailable": {"status": 503, "text": "Plugin unavailable", "scoped": true},
+    "error.plugin_failed": {"status": 502, "text": "Plugin did not complete the request", "scoped": true},
+    "error.plugin_timed_out": {"status": 502, "text": "Integration timed out", "scoped": true},
+    "error.plugin_revision": {"status": 409, "text": "connection registry changed"}
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "catalogs": [
+    {
+      "connection": "reports-east",
+      "package": "reports",
+      "locale": "fr",
+      "messages": {"report.saved": "Rapport enregistré"},
+      "errors": {"error.plugin_parameters": "Paramètres du rapport non valides"}
+    }
+  ]
+}
